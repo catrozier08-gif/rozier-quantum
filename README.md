@@ -1,3 +1,12 @@
+> **This project is retired and no longer maintained.**
+>
+> It was my first attempt at qubit-layout tools. A later review found that its main pass, `RozierPass`, relabels qubits inside the circuit but never chooses physical qubits. Qiskit does the actual placement afterwards, so this package's benchmark differences are not evidence that the method works.
+>
+> My current work is **[rozier-piecepack](https://github.com/catrozier08-gif/rozier-piecepack)** (`pip install rozier-piecepack`). It finds zero-swap layouts that Qiskit's `VF2Layout` misses. It is tested against stock Qiskit, with a regression suite, and on real IBM hardware: 60 of 60 runs had fewer errors, at 44% of stock's error on average. DOI: [10.5281/zenodo.24543879](https://doi.org/10.5281/zenodo.24543879).
+>
+> This repository stays up, read-only, as a record. — Chris Rozier, Rozier Quantum LLC
+
+---
 # Rozier Quantum — SystemReader v2.1.1 - The Self-Healing Release + Real Heron Benchmark
 
 **Fixes now EXECUTE and VERIFY on real IBM Heron 156q - tight string all the way**
